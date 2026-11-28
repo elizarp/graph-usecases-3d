@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graph Use Cases 3D</title>
+<meta name="description" content="Veja, em 3D, como grafos resolvem problemas reais: fraude, recomendação, Customer 360, IAM, rede, supply chain e GraphRAG.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='9' cy='9' r='5' fill='%23018bff'/%3E%3Ccircle cx='23' cy='12' r='4' fill='%23ffb020'/%3E%3Ccircle cx='14' cy='24' r='5' fill='%2357c7e3'/%3E%3Cpath d='M9 9L23 12L14 24Z' stroke='%23fff' stroke-width='1.5' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><span class="logo" aria-hidden="true"></span><span data-i18n="app.title"></span></a>
+  <nav id="mainnav" aria-label="principal"></nav>
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button data-lang="pt" title="Português (Brasil)"><span class="flag">🇧🇷</span>PT</button><button data-lang="en" title="English (USA)"><span class="flag">🇺🇸</span>EN</button><button data-lang="es" title="Español (España)"><span class="flag">🇪🇸</span>ES</button>
+  </div>
+</header>
+<div id="subnav" class="subnav"></div>
+<main id="view"></main>
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-links">
+      <a class="btn" href="https://neo4j.com" target="_blank" rel="noopener" data-i18n="footer.link"></a>
+    </div>
+  </div>
+  <small data-i18n="footer.note"></small>
+</footer>
+
+<!-- Bibliotecas 100% locais (nada de CDN). three.js precisa vir primeiro: expõe window.THREE -->
+<script src="vendor/three.js"></script>
+<script>delete window.__THREE__; /* o 3d-force-graph embute a mesma versão; evita aviso de "múltiplas instâncias" */</script>
+<script src="vendor/3d-force-graph.min.js"></script>
+<script src="vendor/force-graph.min.js"></script>
+<script src="vendor/three-spritetext.min.js"></script>
+
+<!-- Idiomas (arquivos .js, não JSON, por causa do file://) -->
+<script>window.I18N = window.I18N || {};</script>
+<script src="i18n/pt.js"></script>
+<script src="i18n/en.js"></script>
+<script src="i18n/es.js"></script>
+
+<script src="js/dsl.js"></script>
+<script src="js/registry.js"></script>
+<script src="js/graph-engine.js"></script>
+<script src="js/story.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
