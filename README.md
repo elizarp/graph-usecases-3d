@@ -2,7 +2,7 @@
 
 🌐 **English** · [Português (Brasil)](README_ptbr.md) · [Español](README_es.md)
 
-A **proof-of-concept demo of graph concepts**, 100% front-end and offline (plain HTML + JavaScript). It shows in 3D how graphs help in each use case: fraud (banking, health insurance, auto insurance), recommendations (products and real-time), Customer 360, entity resolution, identity and access, network and IT, supply chain, privacy and compliance, industrial digital twin and GraphRAG. Available in PT, EN and ES.
+A **proof-of-concept demo of graph concepts**, 100% front-end and offline (plain HTML + JavaScript). It shows in 3D how graphs help in each use case: fraud (banking, health insurance, auto insurance), recommendations (products and real-time), Customer 360, entity resolution, identity and access, network and IT, supply chain, privacy and compliance, industrial digital twin and GraphRAG. It also has a **GDS algorithms** tab: a catalog of 71 graph algorithms, each with a small 3D graph that explains it. Available in PT, EN and ES.
 
 > Live site: https://eliezerzarpelao.eti.br/graph-usecases-3d/
 
@@ -25,6 +25,7 @@ Settings → Pages → *Deploy from a branch* → `main` / `(root)`. The `.nojek
 - Shortcuts: `→` / `←` step, `T` tour (start/pause), `F` fullscreen, `Esc` closes.
 - The clickable legend filters by node type; search finds nodes by name.
 - First visit: the tour starts by itself after ~18 s on the background screen (if the person does not interact).
+- **GDS algorithms** tab (`#algoritmos`): a searchable catalog of 71 algorithms in 8 families. Each card explains what it answers, how it works and its Cypher procedure, and has a **View in 3D** button that opens a small graph with a plain-language caption and legend (PT/EN/ES).
 
 ## Structure
 
@@ -38,7 +39,10 @@ graph-usecases-3d/
 │   ├── graph-engine.js  wrapper for 3d-force-graph / force-graph: colors, tour, x-ray, orbit, filter, search, 2D/3D
 │   ├── story.js         steps panel, guided tour, Cypher highlighting
 │   ├── registry.js      tab registry
-│   └── dsl.js           helpers to write datasets (optional)
+│   ├── dsl.js           helpers to write datasets (optional)
+│   ├── gds.js           GDS algorithms tab: catalog, search, 3D modal
+│   ├── gds-graphs.js    the 3D mini-graphs (one pattern shared by several algorithms)
+│   └── gds-text.js      Spanish texts and plain-language captions for the algorithms
 ├── data/
 │   └── *.js             one dataset per use case
 ├── i18n/

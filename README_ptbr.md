@@ -2,7 +2,7 @@
 
 🌐 [English](README.md) · **Português (Brasil)** · [Español](README_es.md)
 
-Uma **demonstração de prova de conceito sobre grafos**, 100% front-end e offline (HTML + JavaScript puro). Mostra em 3D como grafos ajudam em cada caso de uso: fraude (banco, seguro saúde, seguro auto), recomendação (de produtos e em tempo real), Customer 360, entity resolution, identidade e acesso, rede e TI, supply chain, privacidade e compliance, digital twin industrial e GraphRAG. Disponível em PT, EN e ES.
+Uma **demonstração de prova de conceito sobre grafos**, 100% front-end e offline (HTML + JavaScript puro). Mostra em 3D como grafos ajudam em cada caso de uso: fraude (banco, seguro saúde, seguro auto), recomendação (de produtos e em tempo real), Customer 360, entity resolution, identidade e acesso, rede e TI, supply chain, privacidade e compliance, digital twin industrial e GraphRAG. Tem também uma aba de **algoritmos GDS**: um catálogo com 71 algoritmos de grafos, cada um com um pequeno grafo 3D que o explica. Disponível em PT, EN e ES.
 
 > Site publicado: https://eliezerzarpelao.eti.br/graph-usecases-3d/
 
@@ -25,6 +25,7 @@ Settings → Pages → *Deploy from a branch* → `main` / `(root)`. O arquivo `
 - Atalhos: `→` / `←` passo, `T` tour (inicia/pausa), `F` tela cheia, `Esc` fecha.
 - Legenda clicável filtra por tipo de nó; a busca encontra nós pelo nome.
 - Primeira visita: o tour começa sozinho após ~18 s no pano de fundo (se a pessoa não interagir).
+- Aba **Algoritmos GDS** (`#algoritmos`): catálogo pesquisável com 71 algoritmos em 8 famílias. Cada card explica o que ele responde, como funciona e o procedimento em Cypher, e tem um botão **Ver em 3D** que abre um pequeno grafo com legenda e explicação em linguagem simples (PT/EN/ES).
 
 ## Estrutura
 
@@ -38,7 +39,10 @@ graph-usecases-3d/
 │   ├── graph-engine.js  wrapper do 3d-force-graph / force-graph: cores, tour, x-ray, orbit, filtro, busca, 2D/3D
 │   ├── story.js         painel de passos, tour guiado, destaque de Cypher
 │   ├── registry.js      registro de abas
-│   └── dsl.js           helpers para escrever datasets (opcionais)
+│   ├── dsl.js           helpers para escrever datasets (opcionais)
+│   ├── gds.js           aba de algoritmos GDS: catálogo, busca, modal 3D
+│   ├── gds-graphs.js    os mini-grafos 3D (um padrão compartilhado por vários algoritmos)
+│   └── gds-text.js      textos em espanhol e legendas simples dos algoritmos
 ├── data/
 │   └── *.js             um dataset por caso de uso
 ├── i18n/
