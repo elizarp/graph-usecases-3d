@@ -25,7 +25,7 @@ Settings → Pages → *Deploy from a branch* → `main` / `(root)`. O arquivo `
 - Atalhos: `→` / `←` passo, `T` tour (inicia/pausa), `F` tela cheia, `Esc` fecha.
 - Legenda clicável filtra por tipo de nó; a busca encontra nós pelo nome.
 - Primeira visita: o tour começa sozinho após ~18 s no pano de fundo (se a pessoa não interagir).
-- Aba **Algoritmos GDS** (`#algoritmos`): catálogo pesquisável com 71 algoritmos em 8 famílias. Cada card explica o que ele responde, como funciona e o procedimento em Cypher, e tem um botão **Ver em 3D** que abre um pequeno grafo com legenda e explicação em linguagem simples (PT/EN/ES).
+- Aba **Algoritmos GDS** (`#algorithms`): catálogo pesquisável com 71 algoritmos em 8 famílias. Cada card explica o que ele responde, como funciona e o procedimento em Cypher, e tem um botão **Ver em 3D** que abre um pequeno grafo com legenda e explicação em linguagem simples (PT/EN/ES).
 
 ## Estrutura
 
@@ -35,7 +35,7 @@ graph-usecases-3d/
 ├── css/
 │   └── style.css
 ├── js/
-│   ├── app.js           rotas por hash (#fraude-banco, #iam…), i18n, home, caso de uso
+│   ├── app.js           rotas por hash (#bank-fraud, #iam…), i18n, home, caso de uso
 │   ├── graph-engine.js  wrapper do 3d-force-graph / force-graph: cores, tour, x-ray, orbit, filtro, busca, 2D/3D
 │   ├── story.js         painel de passos, tour guiado, destaque de Cypher
 │   ├── registry.js      registro de abas

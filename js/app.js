@@ -54,11 +54,14 @@
   function leafByKey(k) { return leaves.filter(function (l) { return l.key === k; })[0]; }
   function leafTitle(l) { return l.child ? L(l.uc.title) + ' · ' + L(l.child.title) : L(l.uc.title); }
 
+  /* rotas antigas (em português) continuam funcionando */
+  var OLD = {'fraude-banco': 'bank-fraud', 'fraude-saude': 'health-fraud', 'fraude-auto': 'auto-fraud', 'produtos': 'product-recommendation', 'recomendacao': 'realtime-recommendation', 'rede': 'network', 'privacidade': 'privacy', 'algoritmos': 'algorithms'};
   function parseHash() {
     var h = (location.hash || '#home').slice(1);
     var parts = h.split('/');
+    if (OLD[parts[0]]) { parts[0] = OLD[parts[0]]; try { history.replaceState(null, '', '#' + parts.join('/')); } catch (e) { /* file:// */ } }
     if (parts[0] === 'home' || !parts[0]) return { type: 'home' };
-    if (parts[0] === 'algoritmos') return { type: 'gds' };
+    if (parts[0] === 'algorithms') return { type: 'gds' };
     var uc = REG.usecases.filter(function (u) { return u.id === parts[0]; })[0];
     if (!uc) return { type: 'home' };
     var cid = parts[1];
@@ -74,7 +77,7 @@
     var items = [
       { href: '#home', key: 'nav.home', on: r.type === 'home' },
       { href: '#' + leaves[0].key, key: 'nav.usecases', on: r.type === 'uc' },
-      { href: '#algoritmos', label: L(window.GDS_VIEW.title), on: r.type === 'gds' }
+      { href: '#algorithms', label: L(window.GDS_VIEW.title), on: r.type === 'gds' }
     ];
     mainnav.innerHTML = items.map(function (i) {
       return '<a href="' + i.href + '" class="' + (i.on ? 'on' : '') + '">' + esc(i.label || t(i.key)) + '</a>';

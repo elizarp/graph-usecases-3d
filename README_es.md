@@ -25,7 +25,7 @@ Settings → Pages → *Deploy from a branch* → `main` / `(root)`. El archivo 
 - Atajos: `→` / `←` paso, `T` tour (inicia/pausa), `F` pantalla completa, `Esc` cierra.
 - La leyenda clicable filtra por tipo de nodo; la búsqueda encuentra nodos por nombre.
 - Primera visita: el tour empieza solo tras ~18 s en la pantalla de contexto (si la persona no interactúa).
-- Pestaña **Algoritmos GDS** (`#algoritmos`): catálogo con búsqueda de 71 algoritmos en 8 familias. Cada tarjeta explica qué responde, cómo funciona y su procedimiento en Cypher, y tiene un botón **Ver en 3D** que abre un pequeño grafo con leyenda y explicación en lenguaje sencillo (PT/EN/ES).
+- Pestaña **Algoritmos GDS** (`#algorithms`): catálogo con búsqueda de 71 algoritmos en 8 familias. Cada tarjeta explica qué responde, cómo funciona y su procedimiento en Cypher, y tiene un botón **Ver en 3D** que abre un pequeño grafo con leyenda y explicación en lenguaje sencillo (PT/EN/ES).
 
 ## Estructura
 
@@ -35,7 +35,7 @@ graph-usecases-3d/
 ├── css/
 │   └── style.css
 ├── js/
-│   ├── app.js           rutas por hash (#fraude-banco, #iam…), i18n, inicio, caso de uso
+│   ├── app.js           rutas por hash (#bank-fraud, #iam…), i18n, inicio, caso de uso
 │   ├── graph-engine.js  wrapper de 3d-force-graph / force-graph: colores, tour, x-ray, orbit, filtro, búsqueda, 2D/3D
 │   ├── story.js         panel de pasos, tour guiado, resaltado de Cypher
 │   ├── registry.js      registro de pestañas

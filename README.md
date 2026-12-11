@@ -25,7 +25,7 @@ Settings → Pages → *Deploy from a branch* → `main` / `(root)`. The `.nojek
 - Shortcuts: `→` / `←` step, `T` tour (start/pause), `F` fullscreen, `Esc` closes.
 - The clickable legend filters by node type; search finds nodes by name.
 - First visit: the tour starts by itself after ~18 s on the background screen (if the person does not interact).
-- **GDS algorithms** tab (`#algoritmos`): a searchable catalog of 71 algorithms in 8 families. Each card explains what it answers, how it works and its Cypher procedure, and has a **View in 3D** button that opens a small graph with a plain-language caption and legend (PT/EN/ES).
+- **GDS algorithms** tab (`#algorithms`): a searchable catalog of 71 algorithms in 8 families. Each card explains what it answers, how it works and its Cypher procedure, and has a **View in 3D** button that opens a small graph with a plain-language caption and legend (PT/EN/ES).
 
 ## Structure
 
@@ -35,7 +35,7 @@ graph-usecases-3d/
 ├── css/
 │   └── style.css
 ├── js/
-│   ├── app.js           hash routes (#fraude-banco, #iam…), i18n, home, use case
+│   ├── app.js           hash routes (#bank-fraud, #iam…), i18n, home, use case
 │   ├── graph-engine.js  wrapper for 3d-force-graph / force-graph: colors, tour, x-ray, orbit, filter, search, 2D/3D
 │   ├── story.js         steps panel, guided tour, Cypher highlighting
 │   ├── registry.js      tab registry
