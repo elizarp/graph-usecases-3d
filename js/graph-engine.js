@@ -79,17 +79,19 @@
       var v = parseInt(hex.slice(1, 7), 16);
       return 'rgba(' + (v >> 16) + ',' + ((v >> 8) & 255) + ',' + (v & 255) + ',' + a + ')';
     }
-    function relColor(l) { /* a aresta toma a cor do nó que a recebe */
+    function relColor(l) { /* a aresta toma a cor do nó que a recebe (ou l.color, se definida) */
+      if (l.color) return l.color;
       var t = typeof l.target === 'object' ? l.target : S.byId[l.target];
       return (t && S.colors[t.label]) || '#cfd1d4';
     }
     function linkColor(l) {
       var c = relColor(l);
       if (isHlLink(l)) return c;
+      if (l.color) return rgba(c, linkDim(l) ? 0.12 : 0.95);
       if (S.xray) return rgba(c, linkDim(l) ? 0.1 : 0.8);
       return rgba(c, linkDim(l) ? 0.06 : 0.42);
     }
-    function linkWidth(l) { return S.hoverLink === l ? 1.6 : isHlLink(l) ? 1 : S.xray ? 0.55 : 0.35; }
+    function linkWidth(l) { return S.hoverLink === l ? Math.max(1.6, (l.w || 0) * 0.5 + 0.4) : l.w ? l.w * 0.5 : isHlLink(l) ? 1 : S.xray ? 0.55 : 0.35; }
     function particles(l) { return isHlLink(l) ? 2 : 0; }
 
     function applyState() {
@@ -340,6 +342,7 @@
           n.__val = 1.1 + Math.min(n.__deg, 12) * 0.5 + (n.risk || 0) * 4;
           if (!S.colors[n.label]) S.colors[n.label] = PALETTE[ci++ % PALETTE.length];
         });
+        if (ds.colors) Object.keys(ds.colors).forEach(function (k) { S.colors[k] = ds.colors[k]; });
         S.hl = null; S.hidden = new Set(); S.query = ''; S.matches = new Set();
         build(S.mode, false);
       },

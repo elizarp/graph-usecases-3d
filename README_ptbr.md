@@ -4,7 +4,7 @@
 
 Uma **demonstração de prova de conceito sobre grafos**, 100% front-end e offline (HTML + JavaScript puro). Mostra em 3D como grafos ajudam em cada caso de uso: fraude (banco, seguro saúde, seguro auto), recomendação (de produtos e em tempo real), Customer 360, entity resolution, identidade e acesso, rede e TI, supply chain, privacidade e compliance, digital twin industrial e GraphRAG. Disponível em PT, EN e ES.
 
-> Site publicado: https://elizarp.github.io/graph-usecases-3d/
+> Site publicado: https://eliezerzarpelao.eti.br/graph-usecases-3d/
 
 ## Como abrir offline
 

@@ -58,6 +58,7 @@
     var h = (location.hash || '#home').slice(1);
     var parts = h.split('/');
     if (parts[0] === 'home' || !parts[0]) return { type: 'home' };
+    if (parts[0] === 'algoritmos') return { type: 'gds' };
     var uc = REG.usecases.filter(function (u) { return u.id === parts[0]; })[0];
     if (!uc) return { type: 'home' };
     var cid = parts[1];
@@ -72,10 +73,11 @@
   function renderNav(r) {
     var items = [
       { href: '#home', key: 'nav.home', on: r.type === 'home' },
-      { href: '#' + leaves[0].key, key: 'nav.usecases', on: r.type === 'uc' }
+      { href: '#' + leaves[0].key, key: 'nav.usecases', on: r.type === 'uc' },
+      { href: '#algoritmos', label: L(window.GDS_VIEW.title), on: r.type === 'gds' }
     ];
     mainnav.innerHTML = items.map(function (i) {
-      return '<a href="' + i.href + '" class="' + (i.on ? 'on' : '') + '">' + esc(t(i.key)) + '</a>';
+      return '<a href="' + i.href + '" class="' + (i.on ? 'on' : '') + '">' + esc(i.label || t(i.key)) + '</a>';
     }).join('');
 
     var html = '';
@@ -122,8 +124,16 @@
     document.body.className = 'v-' + r.type;
     setChrome();
     if (r.type === 'home') showHome();
+    else if (r.type === 'gds') showGds();
     else showUseCase(r.leaf);
     applyI18n(document);
+  }
+
+  /* ---------------- ALGORITMOS GDS ---------------- */
+  function showGds() {
+    var h = window.GDS_VIEW.show({ view: view, L: L, esc: esc, lang: function () { return App.lang; } });
+    Cur.refresh = h.refresh;
+    Cur.cleanup = h.cleanup;
   }
 
   /* ---------------- HOME ---------------- */

@@ -4,7 +4,7 @@
 
 A **proof-of-concept demo of graph concepts**, 100% front-end and offline (plain HTML + JavaScript). It shows in 3D how graphs help in each use case: fraud (banking, health insurance, auto insurance), recommendations (products and real-time), Customer 360, entity resolution, identity and access, network and IT, supply chain, privacy and compliance, industrial digital twin and GraphRAG. Available in PT, EN and ES.
 
-> Live site: https://elizarp.github.io/graph-usecases-3d/
+> Live site: https://eliezerzarpelao.eti.br/graph-usecases-3d/
 
 ## Open it offline
 
