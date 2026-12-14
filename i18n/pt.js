@@ -66,8 +66,9 @@ window.I18N.pt = {
   'cmp.with': 'Com grafo',
   'cmp.table': 'visão em tabela',
   'cmp.graph': 'visão em grafo',
-  'footer.link': 'neo4j.com',
-  'footer.note': 'Dados sintéticos, apenas para demonstração. Este site funciona 100% offline.',
+  'footer.author': 'Autor:',
+  'footer.based': 'Baseado em',
+  'footer.disclaimer': 'Aviso: demonstração independente, não é documentação oficial. Dados sintéticos, apenas para demonstração.',
 
   'label.Customer': 'Cliente', 'label.Account': 'Conta', 'label.Phone': 'Telefone', 'label.Device': 'Dispositivo',
   'label.Address': 'Endereço', 'label.Exchange': 'Exchange cripto', 'label.Patient': 'Paciente', 'label.Doctor': 'Médico',
